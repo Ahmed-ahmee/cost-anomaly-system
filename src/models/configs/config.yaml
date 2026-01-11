@@ -1,0 +1,3 @@
+data_path: data\cost_data.csv
+model_path: .\src\models\cost_anomaly_model.pkl
+random_path: 42
